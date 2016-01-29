@@ -1,6 +1,5 @@
 SessionInfoUpdatedEventArgs contains actual session info in YAML format.
 
-Session Info:
     ---
     WeekendInfo:
      TrackName: southboston
@@ -204,5 +203,4 @@ Session Info:
        SectorStartPct: 0.500
     
     ...
-
-
+    
