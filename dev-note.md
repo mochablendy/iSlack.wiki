@@ -1,0 +1,1 @@
+SessionInfoUpdatedEventArgs contains actual session info.
