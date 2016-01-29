@@ -1,1 +1,1 @@
-SessionInfoUpdatedEventArgs contains actual session info.
+SessionInfoUpdatedEventArgs contains actual session info in YAML format.
