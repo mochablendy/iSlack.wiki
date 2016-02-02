@@ -1,3 +1,11 @@
+event flow:
+
+    _sdk.SessionInfoUpdated += SdkOnSessionInfoUpdated() { this.OnSessionInfoUpdated() }
+    
+    protected virtual void OnSessionInfoUpdated() { this.SessionInfoUpdated() }
+    
+    public event EventHandler<SessionInfoUpdatedEventArgs> SessionInfoUpdated;
+
 SessionInfoUpdatedEventArgs contains actual session info in YAML format.
 
     ---
