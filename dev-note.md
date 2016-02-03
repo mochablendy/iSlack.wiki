@@ -211,4 +211,16 @@ SessionInfoUpdatedEventArgs contains actual session info in YAML format.
        SectorStartPct: 0.500
     
     ...
-    
+
+Session State
+
+    enum irsdk_SessionState
+    {
+        irsdk_StateInvalid,
+        irsdk_StateGetInCar,
+        irsdk_StateWarmup,
+        irsdk_StateParadeLaps,
+        irsdk_StateRacing,
+        irsdk_StateCheckered,
+        irsdk_StateCoolDown
+    };    
